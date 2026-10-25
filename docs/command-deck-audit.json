@@ -1,0 +1,74 @@
+{
+  "projectId": "cyventura",
+  "running": [],
+  "available": {
+    "securityTargets": {
+      "local": "http://127.0.0.1:4180/"
+    },
+    "functionalScripts": [
+      "test",
+      "build",
+      "check"
+    ]
+  },
+  "security": {
+    "local": {
+      "kind": "security",
+      "target": "local",
+      "url": "http://127.0.0.1:4180/",
+      "ranAt": "2026-10-25T22:23:34.538Z",
+      "score": 100,
+      "grade": "A",
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "info": 0
+      },
+      "findings": [],
+      "status": "pass",
+      "detail": "webaudit grade A (100/100): no issues above info."
+    }
+  },
+  "functional": {
+    "kind": "functional",
+    "ranAt": "2026-10-25T22:23:34.710Z",
+    "status": "pass",
+    "detail": "test passed, build passed, check passed",
+    "scripts": [
+      {
+        "script": "test",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 781,
+        "outputTail": "\n> cyventura@1.0.0 test\n> node --experimental-strip-types --test tests/*.test.mjs\n\nTAP version 13\n# (node:32736) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n# (Use `node --trace-warnings ...` to show where the warning was created)\n# Subtest: valid request is persisted with private details and returns only its reference\nok 1 - valid request is persisted with private details and returns only its reference\n  ---\n  duration_ms: 38.8396\n  type: 'test'\n  ...\n# Subtest: same request can be retried without creating duplicates, but changed payload conflicts\nok 2 - same request can be retried without creating duplicates, but changed payload conflicts\n  ---\n  duration_ms: 5.0495\n  type: 'test'\n  ...\n# Subtest: origin, content type, method and CSRF boundaries are enforced\nok 3 - origin, content type, method and CSRF boundaries are enforced\n  ---\n  duration_ms: 2.6531\n  type: 'test'\n  ...\n# Subtest: spam and malformed fields cannot enter the database\nok 4 - spam and malformed fields cannot enter the database\n  ---\n  duration_ms: 3.6378\n  type: 'test'\n  ...\n# Subtest: SQL metacharacters and HTML are stored as data, never interpolated into SQL\nok 5 - SQL metacharacters and HTML are stored as data, never interpolated into SQL\n  ---\n  duration_ms: 3.6246\n  type: 'test'\n  ...\n# Subtest: oversized and invalid JSON requests are rejected\nok 6 - oversized and invalid JSON requests are rejected\n  ---\n  duration_ms: 1.7853\n  type: 'test'\n  ...\n# Subtest: private endpoints and source paths are not exposed, security headers apply\nok 7 - private endpoints and source paths are not exposed, security headers apply\n  ---\n  duration_ms: 2.2202\n  type: 'test'\n  ...\n# Subtest: missing persistence or rate limit service fails closed\nok 8 - missing persistence or rate limit service fails closed\n  ---\n  duration_ms: 0.9739\n  type: 'test'\n  ...\n1..8\n# tests 8\n# suites 0\n# pass 8\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 240.5505\n"
+      },
+      {
+        "script": "build",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 3366,
+        "outputTail": "\n> cyventura@1.0.0 build\n> vite build\n\nvite v7.3.7 building client environment for production...\ntransforming...\n✓ 1574 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   1.12 kB │ gzip:  0.55 kB\ndist/assets/index-Cv87FWMB.css   15.39 kB │ gzip:  3.96 kB\ndist/assets/index-CVlHsQ6T.js   239.08 kB │ gzip: 74.89 kB\n✓ built in 2.43s\n"
+      },
+      {
+        "script": "check",
+        "passed": true,
+        "exitCode": 0,
+        "timedOut": false,
+        "durationMs": 1945,
+        "outputTail": "\n> cyventura@1.0.0 check\n> tsc --noEmit\n\n"
+      }
+    ]
+  },
+  "source": {
+    "kind": "source",
+    "recordedAt": "2026-10-25T22:25:38.766Z",
+    "status": "pass",
+    "reviewer": "Codex source review",
+    "summary": "Reviewed frontend request flow, Worker routing and security headers, strict server-side field/body validation, same-origin JSON submission boundary, prepared D1 statements, idempotent retries with payload hashes, no public request-list API, rate-limiter fail-closed handling and generic errors. Eight API/persistence/security tests and ten desktop/mobile browser tests pass. Patched vulnerable Undici development dependency to 7.30.1; npm audit reports zero advisories. Public deployment verification follows separately; Cloudflare rate limiting is per location and not a complete bot-proofing guarantee.",
+    "findings": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cyventura",
+  "main": "worker/index.ts",
+  "account_id": "ee51c5b08fe421808aa1ec05345ccf1f",
+  "compatibility_date": "2026-10-25",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {"directory": "./dist", "binding": "ASSETS", "run_worker_first": true},
+  "d1_databases": [{"binding":"DB","database_name":"cyventura-requests","database_id":"fea19ad0-1c64-46f3-85cc-c18ac2b94be3","migrations_dir":"migrations"}],
+  "ratelimits": [{"name":"SUBMIT_LIMITER","namespace_id":"1042517293","simple":{"limit":5,"period":60}}],
+  "observability": {"enabled":true,"head_sampling_rate":0.1}
+}

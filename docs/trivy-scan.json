@@ -1,0 +1,21 @@
+{
+  "id": "0b1221d7-4f96-4e73-a2f0-b24f90052cfc",
+  "sessionId": null,
+  "tool": "system.scan",
+  "projectId": "cyventura",
+  "ownerPid": 11080,
+  "status": "complete",
+  "createdAt": "2026-10-25T22:23:34.667Z",
+  "updatedAt": "2026-10-25T22:23:37.887Z",
+  "result": {
+    "projectId": "cyventura",
+    "at": "2026-10-25T22:23:37.880Z",
+    "scope": "Dependency and misconfiguration scan; not malware execution or a live security audit.",
+    "results": [
+      {
+        "target": "package-lock.json"
+      }
+    ]
+  },
+  "error": ""
+}

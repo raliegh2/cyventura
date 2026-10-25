@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-10-25T22:29:07.818491+00:00",
+  "tool": "webaudit",
+  "targets_scanned": 1,
+  "results": [
+    {
+      "target": "https://cyventura.church-care-hub.workers.dev",
+      "url": "https://cyventura.church-care-hub.workers.dev",
+      "timestamp": "2026-10-25T22:29:06.620473+00:00",
+      "findings": [
+        {
+          "category": "headers",
+          "id": "server-banner-present",
+          "severity": "info",
+          "message": "Server header discloses: 'cloudflare'"
+        }
+      ],
+      "errors": [],
+      "score": 100,
+      "grade": "A"
+    }
+  ]
+}

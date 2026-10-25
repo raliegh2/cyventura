@@ -1,0 +1,13 @@
+{
+  "name": "cyventura",
+  "url": "https://cyventura.church-care-hub.workers.dev",
+  "versionId": "974d7ea8-1011-4f8c-8476-9ed32684eb2e",
+  "database": "cyventura-requests",
+  "databaseId": "fea19ad0-1c64-46f3-85cc-c18ac2b94be3",
+  "verifiedOn": "2026-10-25",
+  "productionRequestVerification": {"reference":"CYV-99C5B1C53DBA","persisted":true,"isTest":true},
+  "localTests": {"worker":8,"desktopMobile":10,"passed":18},
+  "customDomain": null,
+  "businessEmail": null,
+  "automaticEmailNotifications": false
+}

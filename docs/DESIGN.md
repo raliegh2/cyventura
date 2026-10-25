@@ -1,0 +1,18 @@
+# Cyventura design system
+
+Cyventura is a custom software company foundation. The visitor's main action is to choose a service and explain a project. The visual direction is an editorial technology studio: warm-white surfaces, near-black type and process band, chartreuse controls, oversized clean sans type, an open service list, and a modular architectural hero artwork.
+
+Tokens: canvas `#f6f5f1`, ink `#131519`, accent `#d9f36c`, line `#d7d8d2`. Body/navigation uses the Arial/Helvetica sans stack. Desktop hero title is 85px with a light weight; the request introduction uses a heavier 101px display style. The desktop content width is capped at 1424px. Hero artwork has a 25px corner radius, the form panel 12px, controls 7–8px. Lucide outline arrows, checks, locks, and menu icons share consistent strokes. Inputs have visible focus, native labels, and explicit control sizing. Reduced-motion preferences disable animation and transitions.
+
+Page sequence: hero → numbered service rows → three-step process → footer. The dedicated request page has an introduction and a white bordered form, with service/project, details, and contact stages. Mobile stacks the hero, services and form, and offers a working menu. The privacy page uses the same typography and surfaces in a reading layout.
+
+## Image provenance
+
+All concepts and the hero artwork were created using the built-in Image Gen tool on October 25, 2026. No third-party client images or fabricated product screenshots were used. All website text and controls are native React/CSS. The served raster asset is `public/architecture.png`; the concepts remain development evidence in `docs/`.
+
+Concept prompts shared this design brief: “High fidelity website design for Cyventura, custom software studio. Landscape 1536x1024 screenshot. Palette warm white #f6f5f1, near-black #131519, electric chartreuse #d9f36c. Confident editorial sans typography, precise fine rules, generous whitespace, strong asymmetry. All site typography and controls intended native HTML/CSS. No claims of clients, numbers, testimonials or pricing. No hero eyebrow. This is a company foundation, no email address available.”
+
+- Home concept: cyventura wordmark, Services/Our approach/Start a project navigation; headline “Your next idea. Built for the real world.”; supplied custom-software description and CTAs; modular white frames around a translucent chartreuse core on an ink background; the beginning of the services section.
+- Services/process concept: the five supplied service options in numbered horizontal rows with lime arrow controls; below, a dark process band with “Tell us the idea”, “Shape the solution”, and “Build, test, launch”. No fabricated proof or prices.
+- Form concept: “Let’s build what’s next.” introduction; an accessible three-step request form, with the five radio options and project name shown in its first state; native inputs, back/continue actions and privacy note.
+- Standalone artwork prompt: “Use reference image only for the right-hand hero artwork. Create a standalone finished artwork asset of that sculpture, with no website UI and no text. Square composition, near-black #131519 background edge-to-edge, no rounded outer frame (CSS will clip). Preserve modular floating off-white panels, translucent chartreuse cube core, very thin white and chartreuse architectural connector lines with small spherical junctions, premium 3D studio render with natural reflections, angled isometric geometry and soft floor shadow. Match the reference's material, forms, lighting and amount of negative space. This is the entire image, artwork only. Do not include wordmark, headings, buttons, captions, borders, navigation or watermark.”

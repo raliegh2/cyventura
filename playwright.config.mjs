@@ -1,0 +1,2 @@
+import {defineConfig,devices} from '@playwright/test';
+export default defineConfig({testDir:'./tests/browser',workers:1,fullyParallel:false,reporter:'list',use:{baseURL:'http://127.0.0.1:4180',channel:'chrome',trace:'retain-on-failure'},webServer:{command:'npm run dev',url:'http://127.0.0.1:4180/api/health',reuseExistingServer:true,timeout:60000},projects:[{name:'desktop',use:{...devices['Desktop Chrome'],viewport:{width:1536,height:1024}}},{name:'mobile',use:{...devices['iPhone 13'],defaultBrowserType:'chromium'}}]});
