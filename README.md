@@ -43,3 +43,9 @@ See [the owner guide](docs/OWNER-GUIDE.md) for reviewing enquiries and making up
 - Submitted data stays private in D1. The account owner reviews it in Cloudflare; a custom admin dashboard is outside this foundation.
 
 Command Deck project: `cyventura`, Build Studio. North Star discovery run `f5a8690b-67db-4f07-bd6b-7e3a24ab4d9c` completed Scout, but Canvas timed out. The site was then designed and implemented directly; Command Deck's separate functional, source-review, webaudit and Trivy checks completed successfully.
+
+## GitHub ownership and recovery
+
+This is the standalone source repository. Command Deck includes a pinned Git submodule; deploy from this repository using its own build, tests and release gates. Secrets, local Wrangler state and production customer data are excluded.
+
+Install with `npm ci --ignore-scripts`, then run `npm run check`, `npm test` and `npm run build`. Existing Worker and database identifiers describe the current deployment; provision separate resources before deploying into another account.
